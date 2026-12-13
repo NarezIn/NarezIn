@@ -16,20 +16,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 10.3mb of code in 740 edited files across 193 commits</small>
+                <small>estimation from 10.3mb of code in 749 edited files across 199 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="294.9524953429466" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="294.9524953429466" y="0" width="49.25319002887343" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="344.20568537182" y="0" width="31.725734356006804" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="375.9314197278268" y="0" width="24.839779884542438" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="400.7711996123692" y="0" width="21.36117942929324" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="422.13237904166243" y="0" width="16.375592037900066" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="438.5079710795625" y="0" width="11.609288433572729" height="8" fill="#083fa1"/>
-                    <rect mask="url(#languages-bar)" x="450.1172595131352" y="0" width="9.882740486864728" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="284.5666448239432" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="284.5666448239432" y="0" width="47.518889498107704" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="332.0855343220509" y="0" width="30.608609599208314" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="362.69414392125924" y="0" width="24.300520213434613" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="386.99466413469383" y="0" width="23.96512296561777" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="410.9597871003116" y="0" width="22.04073445043262" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="433.0005215507442" y="0" width="15.798975620845981" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="448.7994971715902" y="0" width="11.200502828409805" height="8" fill="#083fa1"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -49,6 +49,12 @@
                             <path fill="#b07219" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Java
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        JavaScript
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -73,12 +79,6 @@
                             <path fill="#083fa1" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Markdown
-                    </div>
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        JavaScript
                     </div>
                 </div>
             </section>
